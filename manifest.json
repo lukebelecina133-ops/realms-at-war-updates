@@ -3,6 +3,18 @@
   "schema_version": 1,
   "game_name": "The War of the Six Kingdoms",
   "launcher_name": "Realms at War",
-  "latest_game_version": "45.26",
-  "packages": []
+  "latest_game_version": "45.27",
+  "packages": [
+    {
+      "id": "ashen-storm-v1",
+      "name": "Ashen & Storm DLC",
+      "version": "45.27",
+      "type": "game_update",
+      "description": "Free DLC: Ashen Legion and Stormreach, with eight units for custom battles.",
+      "url": "https://github.com/lukebelecina133-ops/realms-at-war-updates/releases/download/Update/Ashen_Storm_V1_Game_Update_Package.zip",
+      "sha256": "c9b3d37623ad8adbbbbbd4fd98f1d0334f5f6f30dc2dc9bf1d832522522272fb"
+    }
+  ]
+}
+
 }
