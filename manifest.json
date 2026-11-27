@@ -6,7 +6,15 @@
   "launcher_name": "Realms at War",
   "latest_game_version": "45.27",
   "packages": [
-    {
+    {{
+  "id": "realms-shader-v1",
+  "name": "Shader DLC",
+  "version": "1.0",
+  "type": "game_update",
+  "description": "Adds glowing soldier selection effects and shader support.",
+  "url": "https://github.com/lukebelecina133-ops/realms-at-war-updates/releases/download/shader-dlc-v1/Realms_at_War_Shader_DLC_Update.zip",
+  "sha256": "f4f686f38400f61cd84fac5840a879b1a888416c2e37792dc9b8773716cfe5bc"
+}
       "id": "ashen-storm-v1",
       "game_id": "realms_at_war",
       "name": "Ashen & Storm DLC",
